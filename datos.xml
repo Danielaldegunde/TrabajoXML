@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE datos SYSTEM "estructura.dtd">
+
+<centroEducativo>
+    <clase id="1DAM">
+        <curso>DAM</curso>
+        <tutor>Aitor Olivar</tutor>
+
+        <alumno id="1">
+            <nombre>Rafael Tarazona</nombre>
+            <edad>37</edad>
+        </alumno>
+
+        <alumno id="2">
+            <nombre>Álvaro Baz</nombre>
+            <edad>18</edad>
+        </alumno>
+
+        <alumno id="3">
+            <nombre>Daniel Aldegunde</nombre>
+            <edad>18</edad>
+        </alumno>
+
+        <alumno id="4">
+            <nombre>Joaquin Rodriguez</nombre>
+            <edad>18</edad>
+        </alumno>
+
+        <alumno id="5">
+            <nombre>Enrique Pastor</nombre>
+            <edad>18</edad>
+        </alumno>
+
+    </clase>
+
+    <clase id="2DAM">
+        <curso>DAM</curso>
+        <tutor>Daniel Jaén</tutor>
+
+        <alumno id="1">
+            <nombre>Pedro Sánchez</nombre>
+            <edad>20</edad>
+        </alumno>
+
+        <alumno id="2">
+            <nombre>Chete García</nombre>
+            <edad>20</edad>
+        </alumno>
+
+        <alumno id="3">
+            <nombre>Lucia del Valle</nombre>
+            <edad>37</edad>
+        </alumno>
+
+        <alumno id="4">
+            <nombre>Berta Escobar</nombre>
+            <edad>18</edad>
+        </alumno>
+
+        <alumno id="5">
+            <nombre>Emmanuel Rodriguez</nombre>
+            <edad>18</edad>
+        </alumno>
+
+    </clase>
+
+    <clase id="1ASIR">
+        <curso>ASIR</curso>
+        <tutor>Nuria</tutor>
+
+        <alumno id="1">
+            <nombre>Sergio Romero</nombre>
+            <edad>18</edad>
+        </alumno>
+
+        <alumno id="2">
+            <nombre>Alejandro Quintanilla</nombre>
+            <edad>37</edad>
+        </alumno>
+
+        <alumno id="3">
+            <nombre>Jorge Fernandez</nombre>
+            <edad>37</edad>
+        </alumno>
+    </clase>
+
+    <alumno id="4">
+            <nombre>Mauro Narvaez</nombre>
+            <edad>18</edad>
+        </alumno>
+
+        <alumno id="5">
+            <nombre>David Pino</nombre>
+            <edad>18</edad>
+        </alumno>
+</centroEducativo>
